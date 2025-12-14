@@ -1,6 +1,8 @@
 Magic 8 Ball
 by enma67
 
+“Ask a question from the Magical 8 Ball.”
+
 Simple recreation of the Magic 8 Ball but in Javascript.
 
 Prerequisites to run:
