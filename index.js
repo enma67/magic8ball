@@ -54,6 +54,19 @@ function pickRandomResponse(category) {
 	return response;
 }
 
-const category = Math.floor(Math.random() * 2);
-const response = pickRandomResponse(category);
-console.log(response);
+// new question input (it never gets used anyways)
+process.stdout.write("Question: ");
+
+process.stdin.setEncoding("utf8");
+process.stdin.resume();
+
+process.stdin.once("data", (_unused) => {
+	// ignore!
+	process.stdin.pause(); 
+
+	const category = Math.floor(Math.random() * 2);
+	const response = pickRandomResponse(category);
+
+	// add some flair with "8 Ball: response"
+	console.log("8 Ball: " + response);
+});
