@@ -1,0 +1,13 @@
+{
+  "name": "magic8ball",
+  "version": "1.0.0",
+  "description": "Get a response from the magic 8 ball.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "enma67",
+  "license": "ISC",
+  "type": "commonjs"
+}
