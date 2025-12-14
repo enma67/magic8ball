@@ -1,7 +1,7 @@
 {
   "name": "magic8ball",
   "version": "1.0.0",
-  "description": "Get a response from the magic 8 ball.",
+  "description": "Ask a question from the Magical 8 Ball.",
   "main": "index.js",
   "scripts": {
     "start": "node index.js"
